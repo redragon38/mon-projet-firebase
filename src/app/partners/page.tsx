@@ -7,10 +7,10 @@ export default function PartnersPage() {
     <div className="container px-4 py-12 md:px-6 md:py-16">
       <div className="mb-12 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          Our Trusted Partners
+          Nos Partenaires de Confiance
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          We work with a network of logistics and import experts to ensure your products reach the UK market smoothly and efficiently.
+          Nous travaillons avec un réseau d'experts en logistique et en importation pour garantir que vos produits atteignent le marché britannique sans encombre et efficacement.
         </p>
       </div>
 
@@ -23,7 +23,7 @@ export default function PartnersPage() {
                   {partnerImage && (
                     <Image
                       src={partnerImage.imageUrl}
-                      alt={`${partner.name} logo`}
+                      alt={`Logo de ${partner.name}`}
                       fill
                       className="object-contain"
                       sizes="160px"

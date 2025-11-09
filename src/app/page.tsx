@@ -22,21 +22,21 @@ export default function Home() {
   const trends = [
     {
       icon: <Leaf className="h-10 w-10" />,
-      title: 'Health & Ethics',
+      title: 'Santé & Éthique',
       description:
-        'Tap into the growing UK demand for organic, vegan, and allergen-free products with our curated selection.',
+        'Répondez à la demande croissante au Royaume-Uni pour les produits biologiques, végétaliens et sans allergènes avec notre sélection.',
     },
     {
       icon: <Rocket className="h-10 w-10" />,
-      title: 'Convenience',
+      title: 'Praticité',
       description:
-        'Meet the needs of busy consumers with high-quality, ready-to-use French ingredients and meal solutions.',
+        'Répondez aux besoins des consommateurs pressés avec des ingrédients et des solutions de repas français de haute qualité, prêts à l\'emploi.',
     },
     {
       icon: <Award className="h-10 w-10" />,
       title: 'Premiumisation',
       description:
-        'Showcase your finest artisanal and gourmet products to a UK market that values quality and authenticity.',
+        'Présentez vos meilleurs produits artisanaux et gastronomiques à un marché britannique qui valorise la qualité et l\'authenticité.',
     },
   ];
 
@@ -58,19 +58,19 @@ export default function Home() {
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-primary-foreground">
           <div className="container px-4 md:px-6">
             <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-              UK Food & Drink E-commerce Partnership
+              Partenariat E-commerce Agroalimentaire Royaume-Uni
             </h1>
             <p className="mt-6 max-w-3xl text-lg md:text-xl">
-              French Quality at the Heart of Your Growth.
+              La Qualité Française au Cœur de Votre Croissance.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
               <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
                 <Link href="/products">
-                  Discover Products <ArrowRight className="ml-2" />
+                  Découvrir les Produits <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10">
-                <Link href="/#partners">Become a Partner</Link>
+                <Link href="/#partners">Devenir Partenaire</Link>
               </Button>
             </div>
           </div>
@@ -82,11 +82,10 @@ export default function Home() {
         <div className="container px-4 md:px-6">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-              Leverage Key UK Market Trends
+              Tirez parti des tendances clés du marché britannique
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Our platform connects you with products perfectly aligned with what
-              UK consumers are looking for right now.
+              Notre plateforme vous met en relation avec des produits parfaitement adaptés à ce que les consommateurs britanniques recherchent actuellement.
             </p>
           </div>
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
@@ -113,15 +112,15 @@ export default function Home() {
           <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
             <div>
               <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-                Featured French Products
+                Produits Français en Vedette
               </h2>
               <p className="mt-2 text-lg text-muted-foreground">
-                A selection of premium products ready for the UK market.
+                Une sélection de produits premium prêts pour le marché britannique.
               </p>
             </div>
             <Button asChild variant="link" className="text-accent hover:text-accent/90">
               <Link href="/products">
-                View All Products <ArrowRight className="ml-2" />
+                Voir tous les produits <ArrowRight className="ml-2" />
               </Link>
             </Button>
           </div>
@@ -139,10 +138,10 @@ export default function Home() {
           <div className="mx-auto max-w-3xl text-center">
             <Handshake className="mx-auto h-12 w-12 text-accent" />
             <h2 className="font-headline mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-              Our Trusted Logistics & Import Partners
+              Nos Partenaires Logistiques & d'Importation de Confiance
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              We connect you with recommended UK-based partners to streamline your export process and ensure a smooth market entry.
+              Nous vous mettons en relation avec des partenaires recommandés basés au Royaume-Uni pour rationaliser votre processus d'exportation et assurer une entrée en douceur sur le marché.
             </p>
           </div>
           <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-4">
@@ -153,7 +152,7 @@ export default function Home() {
                   {partnerImage && (
                     <Image
                       src={partnerImage.imageUrl}
-                      alt={`${partner.name} logo`}
+                      alt={`Logo de ${partner.name}`}
                       width={160}
                       height={80}
                       className="object-contain"
@@ -167,7 +166,7 @@ export default function Home() {
            <div className="mt-12 text-center">
             <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/5">
               <Link href="/partners">
-                See All Partners
+                Voir tous les partenaires
               </Link>
             </Button>
           </div>

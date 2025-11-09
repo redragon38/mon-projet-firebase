@@ -13,13 +13,13 @@ export function Footer() {
           </Link>
           <nav className="flex flex-wrap justify-center gap-4 text-sm font-medium text-muted-foreground sm:gap-6">
             <Link href="/products" className="transition-colors hover:text-foreground">
-              Products
+              Produits
             </Link>
             <Link href="/partners" className="transition-colors hover:text-foreground">
-              Partners
+              Partenaires
             </Link>
             <Link href="/login" className="transition-colors hover:text-foreground">
-              Login
+              Connexion
             </Link>
             <Link href="#" className="transition-colors hover:text-foreground">
               Contact
@@ -27,8 +27,8 @@ export function Footer() {
           </nav>
         </div>
         <div className="mt-6 border-t pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {currentYear} UK Food Export Gateway. All rights reserved.</p>
-          <p className="mt-1">A B2B platform connecting French producers with UK buyers.</p>
+          <p>&copy; {currentYear} Passerelle d'Exportation Alimentaire pour le Royaume-Uni. Tous droits réservés.</p>
+          <p className="mt-1">Une plateforme B2B connectant les producteurs français aux acheteurs britanniques.</p>
         </div>
       </div>
     </footer>

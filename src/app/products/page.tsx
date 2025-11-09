@@ -9,22 +9,29 @@ import { cn } from '@/lib/utils';
 
 export default function ProductsPage() {
   const [activeFilter, setActiveFilter] = useState<Category | 'All'>('All');
+  const allCategories: (Category | 'All')[] = ['Tous', ...categories];
+  const [displayActiveFilter, setDisplayActiveFilter] = useState<string>('Tous');
+
 
   const filteredProducts =
     activeFilter === 'All'
       ? products
       : products.filter((p) => p.category === activeFilter);
 
-  const allCategories: (Category | 'All')[] = ['All', ...categories];
+
+  const handleFilterClick = (category: Category | 'All', displayCategory: string) => {
+    setActiveFilter(category);
+    setDisplayActiveFilter(displayCategory);
+  };
 
   return (
     <div className="container px-4 py-12 md:px-6 md:py-16">
       <div className="mb-12 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          Our Product Catalogue
+          Notre Catalogue de Produits
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          Explore a curated selection of premium French products ready for the UK market.
+          Découvrez une sélection de produits français premium prêts pour le marché britannique.
         </p>
       </div>
 
@@ -32,11 +39,11 @@ export default function ProductsPage() {
         {allCategories.map((category) => (
           <Button
             key={category}
-            variant={activeFilter === category ? 'default' : 'outline'}
-            onClick={() => setActiveFilter(category)}
-            className={cn("transition-all", activeFilter === category && "bg-accent text-accent-foreground hover:bg-accent/90")}
+            variant={displayActiveFilter === (category === 'All' ? 'Tous' : category) ? 'default' : 'outline'}
+            onClick={() => handleFilterClick(category, category === 'All' ? 'Tous' : category)}
+            className={cn("transition-all", displayActiveFilter === (category === 'All' ? 'Tous' : category) && "bg-accent text-accent-foreground hover:bg-accent/90")}
           >
-            {category}
+            {category === 'All' ? 'Tous' : category}
           </Button>
         ))}
       </div>
@@ -48,7 +55,7 @@ export default function ProductsPage() {
       </div>
        {filteredProducts.length === 0 && (
         <div className="col-span-full text-center py-16">
-          <p className="text-muted-foreground">No products found in this category.</p>
+          <p className="text-muted-foreground">Aucun produit trouvé dans cette catégorie.</p>
         </div>
       )}
     </div>

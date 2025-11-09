@@ -5,9 +5,9 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'UK Food Export Gateway',
+  title: "Passerelle d'Exportation Alimentaire pour le Royaume-Uni",
   description:
-    'A B2B platform to connect French food exporters with UK distributors.',
+    'Une plateforme B2B pour connecter les exportateurs alimentaires français avec les distributeurs britanniques.',
 };
 
 export default function RootLayout({
@@ -16,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="fr" className="scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

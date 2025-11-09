@@ -11,22 +11,22 @@ export default function DashboardPage() {
     <div className="container px-4 py-12 md:px-6 md:py-16">
       <div className="mb-12">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          Producer Dashboard
+          Tableau de Bord Producteur
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          Welcome! Here you can manage your products and view contact requests.
+          Bienvenue ! Ici, vous pouvez gérer vos produits et voir les demandes de contact.
         </p>
       </div>
       <Card>
         <CardHeader>
-          <CardTitle>Coming Soon</CardTitle>
+          <CardTitle>Bientôt Disponible</CardTitle>
           <CardDescription>
-            Full dashboard functionality, including product management and analytics, is under construction.
+            Les fonctionnalités complètes du tableau de bord, y compris la gestion des produits et les analyses, sont en cours de construction.
           </CardDescription>
         </CardHeader>
         <CardContent>
           <p>
-            This area will soon allow you to upload new products, update existing listings, and manage your company profile.
+            Cet espace vous permettra bientôt de télécharger de nouveaux produits, de mettre à jour les listes existantes et de gérer le profil de votre entreprise.
           </p>
         </CardContent>
       </Card>

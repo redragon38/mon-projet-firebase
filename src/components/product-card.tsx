@@ -50,7 +50,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             </div>
           </div>
           <div className="mt-4 flex items-center text-sm font-semibold text-accent">
-            View Details <ArrowRight className="ml-1 h-4 w-4" />
+            Voir les détails <ArrowRight className="ml-1 h-4 w-4" />
           </div>
         </CardContent>
       </Link>

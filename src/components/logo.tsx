@@ -6,7 +6,7 @@ export function Logo({ className }: { className?: string }) {
       <div className="flex h-8 w-8 items-center justify-center rounded-full bg-accent text-accent-foreground">
         <Grape className="h-5 w-5" />
       </div>
-      <span className="hidden sm:inline-block font-headline">UK Food Export Gateway</span>
+      <span className="hidden sm:inline-block font-headline">ExportAlim UK</span>
     </div>
   );
 }
