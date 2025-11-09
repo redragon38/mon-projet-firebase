@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Passerelle d'Exportation Alimentaire pour le Royaume-Uni",
   description:
     'Une plateforme B2B pour connecter les exportateurs alimentaires français avec les distributeurs britanniques.',
+  icons: {
+    icon: '/favicon.ico',
+  },
 };
 
 export default function RootLayout({
