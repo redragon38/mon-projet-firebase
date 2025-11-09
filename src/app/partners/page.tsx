@@ -1,3 +1,5 @@
+'use server';
+
 import Image from 'next/image';
 import { partners, findImage } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';

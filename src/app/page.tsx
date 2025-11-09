@@ -1,3 +1,5 @@
+'use server';
+
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -30,13 +32,13 @@ export default function Home() {
       icon: <Rocket className="h-10 w-10" />,
       title: 'Praticité',
       description:
-        'Répondez aux besoins des consommateurs pressés avec des ingrédients et des solutions de repas français de haute qualité, prêts à l\'emploi.',
+        "Répondez aux besoins des consommateurs pressés avec des ingrédients et des solutions de repas français de haute qualité, prêts à l'emploi.",
     },
     {
       icon: <Award className="h-10 w-10" />,
       title: 'Premiumisation',
       description:
-        'Présentez vos meilleurs produits artisanaux et gastronomiques à un marché britannique qui valorise la qualité et l\'authenticité.',
+        "Présentez vos meilleurs produits artisanaux et gastronomiques à un marché britannique qui valorise la qualité et l'authenticité.",
     },
   ];
 
